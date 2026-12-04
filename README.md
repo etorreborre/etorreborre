@@ -67,11 +67,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Unassigned issue [#737](https://github.com/pragma-org/amaru/issues/737) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-2. ℹ️ Unassigned issue [#1698](https://github.com/pragma-org/amaru/issues/1698) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-3. ℹ️ Assigned issue [#1698](https://github.com/pragma-org/amaru/issues/1698) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-4. ℹ️ Assigned PR [#1713](https://github.com/pragma-org/amaru/pull/1713) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-5. 💪 Opened PR [#1713](https://github.com/pragma-org/amaru/pull/1713) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+1. 🎉 Merged PR [#1713](https://github.com/pragma-org/amaru/pull/1713) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+2. 🗣 Commented on [#26](https://github.com/pragma-org/node-diversity-conformance/issues/26#issuecomment-7375367600) in [pragma-org/node-diversity-conformance](https://github.com/pragma-org/node-diversity-conformance)
+3. ℹ️ Unassigned issue [#737](https://github.com/pragma-org/amaru/issues/737) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+4. ℹ️ Unassigned issue [#1698](https://github.com/pragma-org/amaru/issues/1698) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+5. ℹ️ Assigned issue [#1698](https://github.com/pragma-org/amaru/issues/1698) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
 <!--END_SECTION:activity-->
 
 </details>
