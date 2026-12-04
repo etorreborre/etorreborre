@@ -67,11 +67,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1713](https://github.com/pragma-org/amaru/pull/1713) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-2. 🗣 Commented on [#26](https://github.com/pragma-org/node-diversity-conformance/issues/26#issuecomment-7375367600) in [pragma-org/node-diversity-conformance](https://github.com/pragma-org/node-diversity-conformance)
-3. ℹ️ Unassigned issue [#737](https://github.com/pragma-org/amaru/issues/737) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-4. ℹ️ Unassigned issue [#1698](https://github.com/pragma-org/amaru/issues/1698) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-5. ℹ️ Assigned issue [#1698](https://github.com/pragma-org/amaru/issues/1698) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+1. 🎉 Merged PR [#16](https://github.com/r2rationality/cardano-cbor-dataset/pull/16) in [r2rationality/cardano-cbor-dataset](https://github.com/r2rationality/cardano-cbor-dataset)
+2. ℹ️ Assigned PR [#16](https://github.com/r2rationality/cardano-cbor-dataset/pull/16) in [r2rationality/cardano-cbor-dataset](https://github.com/r2rationality/cardano-cbor-dataset)
+3. 💪 Opened PR [#16](https://github.com/r2rationality/cardano-cbor-dataset/pull/16) in [r2rationality/cardano-cbor-dataset](https://github.com/r2rationality/cardano-cbor-dataset)
+4. 🎉 Merged PR [#1713](https://github.com/pragma-org/amaru/pull/1713) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+5. 🗣 Commented on [#26](https://github.com/pragma-org/node-diversity-conformance/issues/26#issuecomment-7375367600) in [pragma-org/node-diversity-conformance](https://github.com/pragma-org/node-diversity-conformance)
 <!--END_SECTION:activity-->
 
 </details>
