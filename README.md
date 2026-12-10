@@ -67,11 +67,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#28](https://github.com/pragma-org/node-diversity-conformance/pull/28#issuecomment-7562542889) in [pragma-org/node-diversity-conformance](https://github.com/pragma-org/node-diversity-conformance)
-2. 🗣 Commented on [#1783](https://github.com/pragma-org/amaru/pull/1783#issuecomment-7546778971) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-3. 🎉 Merged PR [#1771](https://github.com/pragma-org/amaru/pull/1771) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-4. 🎉 Merged PR [#1692](https://github.com/pragma-org/amaru/pull/1692) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-5. 🔒 Closed issue [#15](https://github.com/r2rationality/cardano-cbor-dataset/issues/15) in [r2rationality/cardano-cbor-dataset](https://github.com/r2rationality/cardano-cbor-dataset)
+1. 🗣 Commented on [#1791](https://github.com/pragma-org/amaru/pull/1791#issuecomment-7597840009) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+2. 💪 Opened PR [#1791](https://github.com/pragma-org/amaru/pull/1791) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+3. ℹ️ Assigned PR [#1791](https://github.com/pragma-org/amaru/pull/1791) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+4. ℹ️ Assigned PR [#1790](https://github.com/pragma-org/amaru/pull/1790) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+5. 💪 Opened PR [#1790](https://github.com/pragma-org/amaru/pull/1790) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
 <!--END_SECTION:activity-->
 
 </details>
