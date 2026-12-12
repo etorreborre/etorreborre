@@ -67,11 +67,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1791](https://github.com/pragma-org/amaru/pull/1791#issuecomment-7597840009) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-2. 💪 Opened PR [#1791](https://github.com/pragma-org/amaru/pull/1791) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-3. ℹ️ Assigned PR [#1791](https://github.com/pragma-org/amaru/pull/1791) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-4. ℹ️ Assigned PR [#1790](https://github.com/pragma-org/amaru/pull/1790) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-5. 💪 Opened PR [#1790](https://github.com/pragma-org/amaru/pull/1790) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+1. 🎉 Merged PR [#29](https://github.com/pragma-org/node-diversity-conformance/pull/29) in [pragma-org/node-diversity-conformance](https://github.com/pragma-org/node-diversity-conformance)
+2. 💪 Opened PR [#29](https://github.com/pragma-org/node-diversity-conformance/pull/29) in [pragma-org/node-diversity-conformance](https://github.com/pragma-org/node-diversity-conformance)
+3. ℹ️ Assigned PR [#29](https://github.com/pragma-org/node-diversity-conformance/pull/29) in [pragma-org/node-diversity-conformance](https://github.com/pragma-org/node-diversity-conformance)
+4. 🗣 Commented on [#1791](https://github.com/pragma-org/amaru/pull/1791#issuecomment-7597840009) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+5. 💪 Opened PR [#1791](https://github.com/pragma-org/amaru/pull/1791) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
 <!--END_SECTION:activity-->
 
 </details>
