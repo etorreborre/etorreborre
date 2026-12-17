@@ -67,11 +67,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1790](https://github.com/pragma-org/amaru/pull/1790) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-2. 🔒 Closed issue [#1665](https://github.com/pragma-org/amaru/issues/1665) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-3. 🗣 Commented on [#1758](https://github.com/pragma-org/amaru/pull/1758#issuecomment-7767448764) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-4. 🎉 Merged PR [#1758](https://github.com/pragma-org/amaru/pull/1758) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
-5. ℹ️ Assigned PR [#1802](https://github.com/pragma-org/amaru/pull/1802) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+1. 🗣 Commented on [#18](https://github.com/r2rationality/cardano-cbor-dataset/issues/18#issuecomment-7811719239) in [r2rationality/cardano-cbor-dataset](https://github.com/r2rationality/cardano-cbor-dataset)
+2. 🎉 Merged PR [#1790](https://github.com/pragma-org/amaru/pull/1790) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+3. 🔒 Closed issue [#1665](https://github.com/pragma-org/amaru/issues/1665) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+4. 🗣 Commented on [#1758](https://github.com/pragma-org/amaru/pull/1758#issuecomment-7767448764) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
+5. 🎉 Merged PR [#1758](https://github.com/pragma-org/amaru/pull/1758) in [pragma-org/amaru](https://github.com/pragma-org/amaru)
 <!--END_SECTION:activity-->
 
 </details>
